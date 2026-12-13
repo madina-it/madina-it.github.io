@@ -1,7 +1,7 @@
 (function(){
   if(location.hash==='#admin'){ location.replace('admin.html'); return; }
   var a=document.createElement('a');
-  a.href='admin.html'; a.textContent='অ্যাডমিন প্যানেল';
+  a.href='admin.html'; a.textContent='MADINA IT';
   a.style.cssText='position:fixed;right:14px;bottom:14px;z-index:9999;background:#0b2a5b;color:#fff;padding:10px 16px;border-radius:999px;font-family:"Hind Siliguri",sans-serif;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)';
   document.body.appendChild(a);
 })();
