@@ -1,9 +1,5 @@
 (function(){
   if(location.hash==='#admin'){ location.replace('admin.html'); return; }
-  var a=document.createElement('a');
-  a.href='admin.html'; a.textContent='MADINA IT';
-  a.style.cssText='position:fixed;right:14px;bottom:14px;z-index:9999;background:#0b2a5b;color:#fff;padding:10px 16px;border-radius:999px;font-family:"Hind Siliguri",sans-serif;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)';
-  document.body.appendChild(a);
 })();
 (function(){
   var firebaseConfig = {"apiKey": "AIzaSyAMiEjZdEO_tu9VFOFKwcxyxs1ong7YKnQ", "authDomain": "madina-it.firebaseapp.com", "projectId": "madina-it", "storageBucket": "madina-it.firebasestorage.app", "messagingSenderId": "665309169519", "appId": "1:665309169519:web:36c51ecc06a17444944a9a"};
